@@ -1,34 +1,33 @@
 {
-  "updatedAt": "2026-11-28T09:56:05.153430+00:00",
+  "updatedAt": "2026-11-29T09:59:00.772615+00:00",
   "paperCount": 121,
-  "corpusSummary": "Across 2026 social-science records, large language models are studied as cognitive processes, research tools, and social actors. Findings illuminate trust, embodiment, and dependence in human-AI interactions; methodological use of LLMs for coding, measurement, and policy analysis; and applications spanning health communication, education, ESG, and governance. The corpus underscores the need for transparency, equity, and critical evaluation in deploying AI in society.",
+  "corpusSummary": "The corpus assembles 2026 social-science studies on large language models across HCI, health, education, and policy. It highlights implications of human–AI collaboration, trust, and embodiment; LLMs as research tools and evaluators; AI’s role in health misinformation, education, and governance; and concerns about fairness, bias, safety, and ethical oversight. Across these records, AI enables new insights and decision supports while exposing risks from misinformation, overreliance, and cultural insensitivity.",
   "themes": [
     {
-      "name": "Human–AI interaction, trust, and user experience",
-      "description": "A broad set of studies investigates trust, perceived humanness, embodiment, and behavioral responses to AI across health, education, and everyday contexts."
+      "name": "Human–AI interaction, trust, and embodiment",
+      "description": "Examines user perceptions of AI’s humanness, empathy, and presence, and how trust, privacy, and social context influence adoption, reliance, and engagement in everyday and professional tasks."
     },
     {
-      "name": "AI as a research tool and methodological innovator in social science",
-      "description": "Researchers deploy LLMs and related tools to assist data collection, coding, evaluation, forecasting, and policy analysis, emphasizing validation, transparency, and governance."
+      "name": "AI as a research tool and governance framework",
+      "description": "Positions LLMs as coding aids, analytical collaborators, and governance instruments, while emphasizing validation, transparency, reproducibility, and ethical oversight in AI-enabled research."
     },
     {
-      "name": "AI in health, wellbeing, and health communication",
-      "description": "Research on AI-related health information, patient education, health communication, and clinical decision support, including safety, equity, and accessibility concerns."
+      "name": "AI in health, education, and wellbeing",
+      "description": "Assesses AI’s roles in health misinformation, digital health equity, patient education, and AI-supported learning, highlighting safety, literacy, and ethical concerns."
     },
     {
-      "name": "AI in education and learning sciences",
-      "description": "Exploration of AI's role in learning, teaching, assessment, curriculum design, and AI literacy, including teacher training and student engagement."
+      "name": "AI in policy, governance, and public participation",
+      "description": "Explores AI use in governance, climate analysis, urban planning, and public participation, noting benefits for decision support alongside governance challenges and risk considerations."
     }
   ],
   "emergingKeywords": [
-    "AI-in-use evaluation",
-    "equity-first governance",
-    "AI as research tool",
-    "trust and transparency in human-AI interaction",
     "AI literacy and education",
-    "health misinformation and public health",
+    "trust and embodiment in HAI",
+    "LLM as research collaborator",
     "multi-agent LLM systems",
-    "fairness and bias in AI-enabled services"
+    "health equity and AI safety",
+    "public participation with AI",
+    "AI fairness and ethical oversight"
   ],
   "yearCounts": [
     {
