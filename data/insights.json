@@ -1,48 +1,49 @@
 {
-  "updatedAt": "2026-11-30T11:15:47.679195+00:00",
-  "paperCount": 121,
-  "corpusSummary": "Across diverse 2026 papers, LLMs are studied for cognition, social interaction, education, health, and policy. The corpus reveals nuanced benefits and risks, emphasizing trust, interpretability, and ethics, while foregrounding LLM-based research methods and governance needs. It highlights embodied, social, and cultural dimensions of AI alongside concerns about misinformation, bias, and dependency.",
+  "updatedAt": "2026-12-01T18:52:12.305815+00:00",
+  "paperCount": 122,
+  "corpusSummary": "The corpus presents a 2026 wave of social-science research on large language models (LLMs) across human–AI interaction, health, education, climate, and policy. Studies emphasize how users construe AI as social actors, the reliability and safety of AI outputs, and governance needs; they also explore LLMs as methodological tools and as tutors, counselors, and evaluators, while noting persistent concerns about bias, ethics, and information integrity.",
   "themes": [
     {
-      "name": "Human–AI interaction, trust, embodiment, and social implications",
-      "description": "Across fields, studies show that richer AI presentations can boost trust, while concerns about privacy, dependency, embodiment, and social dynamics reveal risks and context-specific effects."
+      "name": "Human–AI interaction and sociality",
+      "description": "Studies investigate how users perceive AI as social actors, including trust, humanness, embodiment, attachment, and adoption dynamics across diverse contexts."
     },
     {
-      "name": "AI in education: tutoring, assessment, literacy, and pedagogy",
-      "description": "A broad set of papers analyzes AI-supported tutoring, scaffolding, assessment fidelity, curriculum mapping, and AI literacy initiatives, with mixed learning outcomes and concerns about overreliance and ethics."
+      "name": "LLMs as research tools and methodological innovation",
+      "description": "A body of work evaluates LLMs as data-processing, evaluation, and analytic aids, exploring cross-domain transfer, sentiment analysis, content analysis, and governance considerations."
     },
     {
-      "name": "AI as a research tool: methodology, validation, governance",
-      "description": "The corpus demonstrates promising avenues for automatic coding, analysis, and policy modeling using LLMs, but consistently flags validity, bias, and need for transparent governance and reproducibility."
+      "name": "AI in education: pedagogy, assessment, and literacy",
+      "description": "Research covers AI tutoring, scaffolding, curriculum mapping, assessment, and literacy, alongside concerns about overreliance, ethics, and institutional support."
     },
     {
-      "name": "Health, misinformation, ethics, and equity in AI-enabled systems",
-      "description": "Research shows potential benefits in digital health and education, but also risks around misinformation, health disparities, and the need for equity-focused governance and culturally sensitive design."
+      "name": "Equity, governance, and societal risk of AI",
+      "description": "Papers address governance frameworks, fairness/bias, health equity, and policy challenges arising from AI deployment in health, labor, media, and public life."
     }
   ],
   "emergingKeywords": [
-    "trust-and-transparency",
-    "AI-embodiment",
-    "AI-literacy",
-    "health-misinformation-governance",
-    "equity-first-governance",
-    "AI-assisted-research-methods",
-    "public-policy-governance"
+    "AI literacy",
+    "AI embodiment",
+    "trust in AI",
+    "equity-first governance",
+    "AI-assisted research methods",
+    "AI in education assessment",
+    "health misinformation transparency",
+    "bias and fairness in AI"
   ],
   "yearCounts": [
     {
       "year": "2026",
-      "count": 121
+      "count": 122
     }
   ],
   "fieldCounts": [
     {
-      "field": "Work & education",
+      "field": "AI as research tool",
       "count": 31
     },
     {
-      "field": "AI as research tool",
-      "count": 30
+      "field": "Work & education",
+      "count": 31
     },
     {
       "field": "Human–AI interaction",

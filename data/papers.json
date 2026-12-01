@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T11:15:47.599495+00:00",
+  "updatedAt": "2026-12-01T18:52:12.227505+00:00",
   "papers": [
     {
       "id": "https://openalex.org/W7222632548",
@@ -83,6 +83,20 @@
         "goal": "The study aims to use a large language model to transform multimodal online reviews into competitor-aware product improvement priorities.",
         "methodology": "CompReview extracts and normalizes product features, opinions, sentiments, and evidence from 156,789 Apple and Huawei smartphone reviews and extends importance-performance analysis with competitor-relative gaps.",
         "finding": "The framework achieved high extraction, sentiment, and normalization scores, identified product improvement priorities, and showed that ignoring competitor performance misclassified 33.3% of high-priority attributes."
+      }
+    },
+    {
+      "id": "https://openalex.org/W7240537124",
+      "title": "Transformer models characterise affective dynamics in English twitter discourse during the FIFA World Cup",
+      "authors": "Zhufu Huang, Dongze Song",
+      "journal": "Scientific Reports",
+      "year": 2026,
+      "field": "AI as research tool",
+      "url": "https://doi.org/10.1038/s41598-026-82121-5",
+      "summary": {
+        "goal": "The study aims to characterize affective and normative expression in English-language Twitter discourse during the 2022 FIFA World Cup.",
+        "methodology": "It analyzes 284,716 posts using domain-adapted transformer sentiment and emotion classifiers, temporal aggregation, co-occurrence analysis, topic modeling, and sports-value coding.",
+        "finding": "The sentiment ensemble achieved 0.9440 accuracy and 0.9433 weighted F1, while emotion classification reached 0.6723 micro F1 and 0.5618 macro F1 and revealed themes including national identity, fairness, performance, inclusion, and welfare."
       }
     },
     {
