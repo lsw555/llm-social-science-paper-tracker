@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:03:06.735567+00:00",
+  "updatedAt": "2026-12-04T02:56:56.518613+00:00",
   "papers": [
     {
       "id": "https://openalex.org/W7222632548",
@@ -867,6 +867,20 @@
         "goal": "The study examines how well people distinguish human-authored from AI-generated political social media posts and how perceptions vary by LLM, platform, content, and partisanship.",
         "methodology": "Behavioral experiments had participants identify which of randomly paired posts about the 2024 U.S. presidential debate were AI-generated, with posts varying by author, LLM, platform, and political persona.",
         "finding": "Participants detected AI-generated content only slightly above chance, with detection varying by model, platform, incivility, emotions, and partisan identity."
+      }
+    },
+    {
+      "id": "https://openalex.org/W7153233801",
+      "title": "Human-centric AI digital human advisors and brand trust: social presence versus telepresence",
+      "authors": "TANG YISHU",
+      "journal": "Humanities and Social Sciences Communications",
+      "year": 2026,
+      "field": "Human–AI interaction",
+      "url": "https://doi.org/10.1057/s41599-026-09821-1",
+      "summary": {
+        "goal": "The study examines how users’ perceptions of AI Digital Human Advisor design cues influence brand trust through social presence and telepresence.",
+        "methodology": "It uses cross-sectional survey data from 487 users with prior real-world experience interacting with an AI Digital Human Advisor in digital financial services and analyzes the data with structural equation modeling.",
+        "finding": "All three design-cue categories were associated with social presence and telepresence, but only social presence significantly predicted brand trust and mediated the effects of design cues on trust."
       }
     },
     {

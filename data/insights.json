@@ -1,39 +1,43 @@
 {
-  "updatedAt": "2026-12-03T00:03:06.793819+00:00",
-  "paperCount": 122,
-  "corpusSummary": "Across 2026 social-science papers, large language models (LLMs) are studied as cognitive models, research tools, and everyday agents shaping health, education, governance, and culture. The corpus reveals recurring concerns about reliability, bias, and safety; debates over anthropomorphism, trust, and ethics; and explorations of AI-assisted decision-making, learning, and public discourse. Methodologies span prompts experiments, observational studies, and tool-building with attention to validation and equity.",
+  "updatedAt": "2026-12-04T02:56:56.597250+00:00",
+  "paperCount": 123,
+  "corpusSummary": "This corpus synthesizes 2026 social-science papers on large language models across health, education, policy, media, and work domains. It highlights empirical evaluations of AI outputs, human–AI interactions, and AI-enabled research methods. Recurring concerns include trust, transparency, bias, and ethical considerations, alongside evidence of AI-driven learning enhancements and risks of dependency, misinformation, and cultural misalignment in diverse settings.",
   "themes": [
     {
-      "name": "Trust, humanness, and adoption in human–AI interaction",
-      "description": "Across health, education, and consumer contexts, studies reveal that perceived humanness, empathy, privacy concerns, and transparency cues profoundly shape trust, user choice, and engagement with AI systems."
+      "name": "LLMs as research tools and methodological innovations",
+      "description": "Papers demonstrate LLMs aiding coding, classification, data synthesis, framing development, and ethics evaluation, with emphasis on validation, transparency, and methodological rigor."
     },
     {
-      "name": "LLMs as research tools: validation, governance, and methodological challenges",
-      "description": "A broad set of works uses LLMs for data analysis, governance, and evaluation, yet consistently highlights validity risks, the need for transparency, careful benchmarking, and governance frameworks."
+      "name": "Trust, transparency, and governance in AI-enabled information ecosystems",
+      "description": "Across domains, studies test source transparency, accuracy warnings, and governance concepts and their impact on user trust, verification behaviors, and safe usage."
     },
     {
-      "name": "AI in education: tutoring, assessment, and literacy",
-      "description": "Empirical work shows AI-powered tutoring, scaffolding, and assessment can boost learning outcomes and efficiency, while concerns about overreliance, ethics, and equity persist."
+      "name": "Human–AI interaction, social dynamics, and well-being",
+      "description": "Research investigates embodiment, social attachment, perceived humanness, addiction risk, and broader social effects of AI in workplaces, education, health, and consumer contexts."
     },
     {
-      "name": "AI in health, misinformation, and digital ethics",
-      "description": "The corpus covers AI-enabled health information, misinformation mitigation, patient communication, and equity-focused governance, underscoring safety, readability, and cultural adequacy concerns."
+      "name": "AI in education: literacy, pedagogy, and assessment",
+      "description": "A substantial portion analyzes AI’s role in learning, AI literacy, scaffolding, assessment, integrity, and the implications for teachers and institutions."
+    },
+    {
+      "name": "Equity, representation, and cultural adequacy in AI systems",
+      "description": "Studies address cultural and linguistic diversity, First Nations perspectives, global south contexts, and calls for equity-focused governance to mitigate bias and misalignment."
     }
   ],
   "emergingKeywords": [
-    "trust and anthropomorphism in AI",
-    "LLM governance and validation",
-    "AI-assisted learning and assessment",
-    "health misinformation and AI safety",
-    "equity and fairness in AI deployment",
-    "multi-agent LLM simulations and polarization",
-    "AI-enabled public opinion measurement",
-    "transparency and accuracy in AI outputs"
+    "trust and transparency in AI",
+    "accuracy warnings and selective reliance",
+    "AI literacy and education",
+    "equity-first governance",
+    "cultural adequacy and representation",
+    "AI dependency and well-being",
+    "AI-enabled research methods",
+    "misinformation and health communication"
   ],
   "yearCounts": [
     {
       "year": "2026",
-      "count": 122
+      "count": 123
     }
   ],
   "fieldCounts": [
@@ -47,7 +51,7 @@
     },
     {
       "field": "Human–AI interaction",
-      "count": 23
+      "count": 24
     },
     {
       "field": "Health & wellbeing",
