@@ -1,38 +1,33 @@
 {
-  "updatedAt": "2026-12-04T02:56:56.597250+00:00",
+  "updatedAt": "2026-12-05T10:21:38.194917+00:00",
   "paperCount": 123,
-  "corpusSummary": "This corpus synthesizes 2026 social-science papers on large language models across health, education, policy, media, and work domains. It highlights empirical evaluations of AI outputs, human–AI interactions, and AI-enabled research methods. Recurring concerns include trust, transparency, bias, and ethical considerations, alongside evidence of AI-driven learning enhancements and risks of dependency, misinformation, and cultural misalignment in diverse settings.",
+  "corpusSummary": "A diverse 2026 corpus of social-science work on large language models, spanning LLM behavior, human–AI interaction, AI as a research tool, health and education, and policy. It foregrounds evaluation, fairness, governance, trust, embodiment, and methodological innovation, while examining adoption, literacy, and the epistemic implications of AI augmentation across domains. Findings are varied and context-dependent, highlighting ethical and practical challenges.",
   "themes": [
     {
-      "name": "LLMs as research tools and methodological innovations",
-      "description": "Papers demonstrate LLMs aiding coding, classification, data synthesis, framing development, and ethics evaluation, with emphasis on validation, transparency, and methodological rigor."
+      "name": "Evaluation, governance, and safety of LLMs in high-stakes contexts",
+      "description": "Studies examine equity-focused governance, safety, readability, bias, and accuracy across health, education, and ethics-review contexts, emphasizing validation and caution against overreliance."
     },
     {
-      "name": "Trust, transparency, and governance in AI-enabled information ecosystems",
-      "description": "Across domains, studies test source transparency, accuracy warnings, and governance concepts and their impact on user trust, verification behaviors, and safe usage."
+      "name": "Trust, embodiment, and dependency in human–AI interaction",
+      "description": "Research shows trust rises with anthropomorphic cues and social presence, while embodiment and dependency shape well-being, adoption, and susceptibility to mis/disinformation."
     },
     {
-      "name": "Human–AI interaction, social dynamics, and well-being",
-      "description": "Research investigates embodiment, social attachment, perceived humanness, addiction risk, and broader social effects of AI in workplaces, education, health, and consumer contexts."
+      "name": "AI as research tool and methodological innovation",
+      "description": "A wave of work uses LLMs for content analysis, simulations, and evaluation pipelines, raising questions about validity, bias, transparency, and the need for standardized evaluation."
     },
     {
-      "name": "AI in education: literacy, pedagogy, and assessment",
-      "description": "A substantial portion analyzes AI’s role in learning, AI literacy, scaffolding, assessment, integrity, and the implications for teachers and institutions."
-    },
-    {
-      "name": "Equity, representation, and cultural adequacy in AI systems",
-      "description": "Studies address cultural and linguistic diversity, First Nations perspectives, global south contexts, and calls for equity-focused governance to mitigate bias and misalignment."
+      "name": "AI education, literacy, and adoption across settings",
+      "description": "Empirical studies explore AI adoption and literacy from K-12 to higher education and rural contexts, highlighting pedagogy, training needs, and institutional governance."
     }
   ],
   "emergingKeywords": [
-    "trust and transparency in AI",
-    "accuracy warnings and selective reliance",
-    "AI literacy and education",
     "equity-first governance",
-    "cultural adequacy and representation",
-    "AI dependency and well-being",
-    "AI-enabled research methods",
-    "misinformation and health communication"
+    "AI-in-use evaluation framework",
+    "trust and embodiment in AI",
+    "multi-agent LLM simulations",
+    "AI literacy in education",
+    "AI in health communication",
+    "AI in public policy and urban planning"
   ],
   "yearCounts": [
     {
