@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T10:01:47.485068+00:00",
+  "updatedAt": "2026-12-07T11:09:44.108928+00:00",
   "papers": [
     {
       "id": "https://openalex.org/W7222632548",
@@ -940,6 +940,20 @@
       }
     },
     {
+      "id": "https://openalex.org/W7242631179",
+      "title": "Generative AI and journalistic practices in China: individual choices, organisational attitudes, and the media environment",
+      "authors": "Eugene Ch’ng, Yibing You",
+      "journal": "Humanities and Social Sciences Communications",
+      "year": 2026,
+      "field": "Media & communication",
+      "url": "https://doi.org/10.1057/s41599-026-09746-9",
+      "summary": {
+        "goal": "The study examines how Mainland Chinese journalists adopt generative AI across journalistic tasks and perceive its effects on work and future displacement.",
+        "methodology": "It uses a geographically distributed non-probability survey of 106 journalists, measuring adoption, access, practicality, trust, job impacts, and upskilling intentions, with statistical tests and confirmatory factor analysis.",
+        "finding": "Journalists selectively delegate low-risk writing and information-management tasks while retaining verification, judgment, editorial voice, and accountability, with practicality, trust, and accessibility associated with greater use."
+      }
+    },
+    {
       "id": "https://openalex.org/W4399116274",
       "title": "Generating interesting scientific ideas using knowledge graphs and LLMs: Evaluations with 100 research group leaders",
       "authors": "Xuemei Gu, Mario Krenn",
@@ -965,6 +979,20 @@
         "goal": "The study examines how university students’ attitudes toward AI and motivations for using it shape AI dependency.",
         "methodology": "A questionnaire study of 405 university students measured AI attitudes, use motivations, and AI dependency, and identified dependency profiles.",
         "finding": "AI attitudes influenced dependency indirectly through motivation, with intrinsic motivation reducing dependency and identified or external motivation increasing it, while users clustered into dependent, moderate, and conservative profiles."
+      }
+    },
+    {
+      "id": "https://openalex.org/W7244110026",
+      "title": "Foundation model-powered computer-aided multi-task histopathological diagnosis for female breast cancer in an international multicenter study",
+      "authors": "Xu Chen, Yuxin Wu, Tingting Xie, Yuchuan Guo, Yanquan Lv, Anant Madabhushi, Xiujuan Lei, Zaiyi Liu",
+      "journal": "Nature Communications",
+      "year": 2026,
+      "field": "Human–AI interaction",
+      "url": "https://doi.org/10.1038/s41467-026-79748-3",
+      "summary": {
+        "goal": "The study aims to develop and evaluate a pathology foundation-model system for multicenter breast cancer diagnosis and assess its benefit to pathologists.",
+        "methodology": "The system integrates epithelial-region delineation, tumor subtyping, and grading, is trained on 994 patients, validated on seven external datasets involving 1,563 patients, and compared with pathologists and an AI-assisted strategy.",
+        "finding": "The system achieved strong diagnostic performance, while AI assistance improved pathologists’ agreement and reduced misdiagnoses, particularly among less experienced pathologists."
       }
     },
     {

@@ -1,42 +1,39 @@
 {
-  "updatedAt": "2026-12-06T10:01:47.545717+00:00",
-  "paperCount": 123,
-  "corpusSummary": "The corpus assembles 80+ 2026 social-science papers examining large language models across behavior, HCI, health, education, climate, and governance. The works collectively explore methodological uses, ethical and fairness concerns, user trust and engagement, educational integration, health information, and policy-relevant applications. Findings show LLMs can augment analysis, tutoring, and decision-making while raising concerns about bias, misinformation, dependency, and governance; yet many results remain context-bound and require verification.",
+  "updatedAt": "2026-12-07T11:09:44.177652+00:00",
+  "paperCount": 125,
+  "corpusSummary": "Across the 2026 corpus, researchers probe when and how large language models (LLMs) should be used, validated, and governed in domains from health and education to public policy. The records emphasize practical evaluation, equity and safety standards, transparent sourcing, and human oversight; they explore social dynamics, trust, embodiment, and the psychology of AI adoption; and treat LLMs as tools and collaborators for research, design, and policy with caution about bias and misuse.",
   "themes": [
     {
-      "name": "Methodology, evaluation, and governance of LLMs in social science",
-      "description": "Papers collectively assess how LLMs can be used as research tools, how to validate and evaluate them, and how governance and ethical considerations shape rigorous social-science study."
+      "name": "Governance, safety, and equity in AI deployment",
+      "description": "Papers propose equity-first governance, safety auditing, and responsible deployment of LLMs across health, education, and policy contexts."
     },
     {
-      "name": "Human–AI interaction, trust, and social dynamics",
-      "description": "Research explores user trust, adoption barriers, perceived humanness and embodiment, and the social consequences of AI in daily life and organizational settings."
+      "name": "Trust, embodiment, and social dynamics in human–AI interaction",
+      "description": "Studies examine perceived humanness and empathy, social presence, addiction risk, and how AI shapes relationships, networks, and everyday decision making."
     },
     {
-      "name": "AI in education and learning technologies",
-      "description": "Studies investigate AI tutoring, classroom integration, curricula changes, student engagement, and AI literacy across educational contexts."
+      "name": "LLMs as research tools and agent-based systems",
+      "description": "Research demonstrates LLMs for data analysis, annotation, coding, and multi-agent simulations, while highlighting validation, bias, and ethical oversight."
     },
     {
-      "name": "Health, wellbeing, and health communication in AI contexts",
-      "description": "Papers examine AI-generated health information, patient education, clinician support, and the spread or mitigation of health misinformation with equity considerations."
-    },
-    {
-      "name": "Climate, policy, governance, and public life via AI",
-      "description": "Analyses of ESG, climate sentiment, public-participation design, policymaking, and AI’s role in media and governance."
+      "name": "AI in education: literacy, tutoring, and assessment",
+      "description": "A suite of studies investigates AI-assisted tutoring, classroom integration, assessment practices, and educator/student AI literacy across diverse contexts."
     }
   ],
   "emergingKeywords": [
-    "AI as research tool",
-    "Trust and embodiment in HCI",
-    "AI literacy and dependency",
-    "Equity-first AI governance",
-    "AI in education and tutoring",
-    "Health misinformation and AI",
-    "Climate/policy AI and public life"
+    "equity-first governance",
+    "AI-in-use evaluation",
+    "AI literacy for older adults",
+    "trust and social presence",
+    "multi-agent LLM simulations",
+    "AI-assisted pedagogy and assessment",
+    "source transparency and accuracy warnings",
+    "AI bias and fairness in health and education"
   ],
   "yearCounts": [
     {
       "year": "2026",
-      "count": 123
+      "count": 125
     }
   ],
   "fieldCounts": [
@@ -50,7 +47,7 @@
     },
     {
       "field": "Human–AI interaction",
-      "count": 24
+      "count": 25
     },
     {
       "field": "Health & wellbeing",
@@ -62,7 +59,7 @@
     },
     {
       "field": "Media & communication",
-      "count": 5
+      "count": 6
     },
     {
       "field": "Public opinion & politics",
