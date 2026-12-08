@@ -1,45 +1,44 @@
 {
-  "updatedAt": "2026-12-07T11:09:44.177652+00:00",
-  "paperCount": 125,
-  "corpusSummary": "Across the 2026 corpus, researchers probe when and how large language models (LLMs) should be used, validated, and governed in domains from health and education to public policy. The records emphasize practical evaluation, equity and safety standards, transparent sourcing, and human oversight; they explore social dynamics, trust, embodiment, and the psychology of AI adoption; and treat LLMs as tools and collaborators for research, design, and policy with caution about bias and misuse.",
+  "updatedAt": "2026-12-08T12:56:30.293241+00:00",
+  "paperCount": 126,
+  "corpusSummary": "Across hundreds of 2026 papers, the corpus reveals a wide spectrum of large language model research in social science contexts: assessing cognition, bias, and empathy; AI as research tool and methodological innovation; health communication, education, and public policy; human–AI interaction in trust, trustworthiness, and behavior; and ethical governance, equity, and safety concerns. The findings emphasize nuanced human-AI collaboration, evaluation, and responsible deployment, with attention to misinformation, bias, and cultural situatedness.",
   "themes": [
     {
-      "name": "Governance, safety, and equity in AI deployment",
-      "description": "Papers propose equity-first governance, safety auditing, and responsible deployment of LLMs across health, education, and policy contexts."
+      "name": "Cognition, mind, and affect in LLMs",
+      "description": "Explores how LLMs simulate or diverge from human cognition, theory-of-mind, affect, and social cognition, highlighting limits such as embodied knowledge gaps and risks of anthropomorphism."
     },
     {
-      "name": "Trust, embodiment, and social dynamics in human–AI interaction",
-      "description": "Studies examine perceived humanness and empathy, social presence, addiction risk, and how AI shapes relationships, networks, and everyday decision making."
+      "name": "AI as research instrument and methodological frontier",
+      "description": "Surveys how researchers deploy LLMs for coding, analysis, simulation, and evaluation across disciplines, while grappling with validity, transparency, reproducibility, and governance."
     },
     {
-      "name": "LLMs as research tools and agent-based systems",
-      "description": "Research demonstrates LLMs for data analysis, annotation, coding, and multi-agent simulations, while highlighting validation, bias, and ethical oversight."
+      "name": "Human–AI interaction, trust, and everyday adoption",
+      "description": "Maps trust, engagement, perceived addictiveness, social presence, embodiment, and adoption barriers shaping everyday use of AI in health, education, work, and crisis contexts."
     },
     {
-      "name": "AI in education: literacy, tutoring, and assessment",
-      "description": "A suite of studies investigates AI-assisted tutoring, classroom integration, assessment practices, and educator/student AI literacy across diverse contexts."
+      "name": "Equity, ethics, safety, and governance of AI in society",
+      "description": "Centers on governance frameworks, fairness, health equity, misinformation mitigation, and responsible deployment across digital health, education, media, and public policy."
     }
   ],
   "emergingKeywords": [
+    "anthropomorphism mitigation",
+    "AI literacy in higher education",
+    "source transparency & accuracy warnings",
     "equity-first governance",
-    "AI-in-use evaluation",
-    "AI literacy for older adults",
-    "trust and social presence",
-    "multi-agent LLM simulations",
-    "AI-assisted pedagogy and assessment",
-    "source transparency and accuracy warnings",
-    "AI bias and fairness in health and education"
+    "trust and social presence in AI",
+    "AI misinformation resilience",
+    "LLM-based methodological rigor"
   ],
   "yearCounts": [
     {
       "year": "2026",
-      "count": 125
+      "count": 126
     }
   ],
   "fieldCounts": [
     {
       "field": "AI as research tool",
-      "count": 31
+      "count": 32
     },
     {
       "field": "Work & education",

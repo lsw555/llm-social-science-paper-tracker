@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T11:09:44.108928+00:00",
+  "updatedAt": "2026-12-08T12:56:30.219886+00:00",
   "papers": [
     {
       "id": "https://openalex.org/W7222632548",
@@ -1119,6 +1119,20 @@
         "goal": "The study evaluates the safety, accuracy, empathy, information quality, and readability of public-facing LLM chatbots for postoperative pain education.",
         "methodology": "Researchers tested seven chatbot interfaces with 51 postoperative pain questions, producing 357 responses assessed through blinded clinical review and paired nonparametric comparisons.",
         "finding": "Eleven responses were unsafe, while performance differed significantly across interfaces, with ChatGPT highest in accuracy, Claude highest in empathy, and Copilot most readable."
+      }
+    },
+    {
+      "id": "https://openalex.org/W4409765068",
+      "title": "Evaluating ChatGPT-4o’s Performance in Construction of Q-Matrix for a Cognitive Diagnostic Assessment",
+      "authors": "Semih Aşiret, Seçil Ömür Sünbül",
+      "journal": "Humanities and Social Sciences Communications",
+      "year": 2026,
+      "field": "AI as research tool",
+      "url": "https://doi.org/10.1057/s41599-026-09817-x",
+      "summary": {
+        "goal": "The study evaluates ChatGPT-4o’s ability to construct Q-matrices for cognitive diagnostic assessments.",
+        "methodology": "It compares researcher-, ChatGPT-4o-assisted, and human-expert-validated Q-matrices using fraction-subtraction and TIMSS mathematics items, overlap rates, validity tests, recovery rates, and model-data fit indices.",
+        "finding": "ChatGPT-4o showed substantial agreement with experts on the fraction-subtraction dataset and considerable overall potential, but human validation remained essential, especially for the TIMSS dataset."
       }
     },
     {
