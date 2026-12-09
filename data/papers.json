@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:56:30.219886+00:00",
+  "updatedAt": "2026-12-09T14:27:18.466198+00:00",
   "papers": [
     {
       "id": "https://openalex.org/W7222632548",
@@ -657,6 +657,20 @@
         "goal": "The study examines factors associated with rural teachers’ adoption of generative AI and whether digital divide conditions moderate these relationships.",
         "methodology": "Researchers surveyed 971 rural teachers in Guangxi, China, and analyzed the data using structural equation modeling and moderation analysis.",
         "finding": "Technical support, perceived usefulness, and perceived ease of use were positively associated with adoption attitudes, while digital divide conditions moderated the relationship between ease of use and attitudes."
+      }
+    },
+    {
+      "id": "https://openalex.org/W7247583339",
+      "title": "Mental cocaine or psychological painkiller? Governing the risks of AI emotional companionship in China through the Swiss cheese model",
+      "authors": "Tan Zhao, Xin Jin, Xuan Wang",
+      "journal": "Humanities and Social Sciences Communications",
+      "year": 2026,
+      "field": "Human–AI interaction",
+      "url": "https://doi.org/10.1057/s41599-026-09805-1",
+      "summary": {
+        "goal": "The study examines how China’s governance framework addresses the risks of emotional manipulation, dependence, and displacement of human relationships in AI emotional companionship.",
+        "methodology": "It applies the Swiss cheese model to analyze five lines of defense before and after the 2026 Interim Measures for Administration of Anthropomorphic AI Interaction Services.",
+        "finding": "The study finds that specialized regulation improves fragmented governance but leaves gaps in identifying dependence, verifying safety, defining manipulation, protecting users, and connecting AI governance with offline support and civil remedies."
       }
     },
     {

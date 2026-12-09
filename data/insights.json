@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-08T12:56:30.293241+00:00",
-  "paperCount": 126,
-  "corpusSummary": "Across hundreds of 2026 papers, the corpus reveals a wide spectrum of large language model research in social science contexts: assessing cognition, bias, and empathy; AI as research tool and methodological innovation; health communication, education, and public policy; human–AI interaction in trust, trustworthiness, and behavior; and ethical governance, equity, and safety concerns. The findings emphasize nuanced human-AI collaboration, evaluation, and responsible deployment, with attention to misinformation, bias, and cultural situatedness.",
+  "updatedAt": "2026-12-09T14:27:18.523671+00:00",
+  "paperCount": 127,
+  "corpusSummary": "Across the 2026 corpus, studies examine governance, safety, and ethics of large language models; the social dynamics of human–AI interaction; methodological and empirical uses of LLMs as research tools; and AI's roles in education, health communication, and public discourse. Recurring concerns include bias, transparency, accountability, and dependence, alongside evidence of AI-enabled decision support, learning enhancements, and new forms of predictive analytics.",
   "themes": [
     {
-      "name": "Cognition, mind, and affect in LLMs",
-      "description": "Explores how LLMs simulate or diverge from human cognition, theory-of-mind, affect, and social cognition, highlighting limits such as embodied knowledge gaps and risks of anthropomorphism."
+      "name": "Governance, safety, and ethics of large language models across domains",
+      "description": "Papers propose equity-focused governance in health, transparency and accuracy warnings, risk management for illicit instructions, and governance gaps, highlighting the need for cross-domain safety and accountability."
     },
     {
-      "name": "AI as research instrument and methodological frontier",
-      "description": "Surveys how researchers deploy LLMs for coding, analysis, simulation, and evaluation across disciplines, while grappling with validity, transparency, reproducibility, and governance."
+      "name": "Human–AI interaction, trust, embodiment, and social relations",
+      "description": "Research investigates AI device embodiment, perceived humanness, social presence, trust formation, and dependence, and their impacts on wellbeing and behavior across health, education, and consumer contexts."
     },
     {
-      "name": "Human–AI interaction, trust, and everyday adoption",
-      "description": "Maps trust, engagement, perceived addictiveness, social presence, embodiment, and adoption barriers shaping everyday use of AI in health, education, work, and crisis contexts."
+      "name": "LLMs as research tools and methodological innovations",
+      "description": "Literature develops LLM-driven workflows for coding, data extraction, bias detection, and policy planning, while addressing validity, transparency, and reproducibility."
     },
     {
-      "name": "Equity, ethics, safety, and governance of AI in society",
-      "description": "Centers on governance frameworks, fairness, health equity, misinformation mitigation, and responsible deployment across digital health, education, media, and public policy."
+      "name": "AI in education and learning outcomes",
+      "description": "Studies on teacher and student adoption of GenAI, tutoring, scaffolding, assessment, and curriculum mapping reveal learning gains alongside concerns about integrity, dependence, and ethics."
     }
   ],
   "emergingKeywords": [
-    "anthropomorphism mitigation",
-    "AI literacy in higher education",
-    "source transparency & accuracy warnings",
     "equity-first governance",
-    "trust and social presence in AI",
-    "AI misinformation resilience",
-    "LLM-based methodological rigor"
+    "AI device embodiment",
+    "trust and transparency in AI feedback",
+    "AI literacy in education",
+    "multi-agent LLM simulations",
+    "AI-assisted assessment",
+    "ethics of AI in health communication"
   ],
   "yearCounts": [
     {
       "year": "2026",
-      "count": 126
+      "count": 127
     }
   ],
   "fieldCounts": [
@@ -46,7 +46,7 @@
     },
     {
       "field": "Human–AI interaction",
-      "count": 25
+      "count": 26
     },
     {
       "field": "Health & wellbeing",
