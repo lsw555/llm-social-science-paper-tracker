@@ -1,33 +1,34 @@
 {
-  "updatedAt": "2026-12-09T14:27:18.523671+00:00",
+  "updatedAt": "2026-12-10T16:33:12.557682+00:00",
   "paperCount": 127,
-  "corpusSummary": "Across the 2026 corpus, studies examine governance, safety, and ethics of large language models; the social dynamics of human–AI interaction; methodological and empirical uses of LLMs as research tools; and AI's roles in education, health communication, and public discourse. Recurring concerns include bias, transparency, accountability, and dependence, alongside evidence of AI-enabled decision support, learning enhancements, and new forms of predictive analytics.",
+  "corpusSummary": "A cautious synthesis of 2026 social-science work on large language models (LLMs) across health, education, policy, and everyday use. The corpus highlights governance and equity concerns, dynamics of trust and adoption in human–AI interactions, methodological leverage of LLMs as research tools, and the promise plus perils of AI in learning, health communication, and public discourse—emphasizing validation, transparency, and human oversight.",
   "themes": [
     {
-      "name": "Governance, safety, and ethics of large language models across domains",
-      "description": "Papers propose equity-focused governance in health, transparency and accuracy warnings, risk management for illicit instructions, and governance gaps, highlighting the need for cross-domain safety and accountability."
+      "name": "Governance, ethics, and equity in LLM deployment",
+      "description": "Across healthcare, education, and public services, studies emphasize governance mechanisms, auditing, and equity-focused design to curb bias, protect users, and ensure culturally sensitive use."
     },
     {
-      "name": "Human–AI interaction, trust, embodiment, and social relations",
-      "description": "Research investigates AI device embodiment, perceived humanness, social presence, trust formation, and dependence, and their impacts on wellbeing and behavior across health, education, and consumer contexts."
+      "name": "Trust, adoption, and social dynamics in human–AI interaction",
+      "description": "Research consistently investigates how presentation, anthropomorphism, transparency, and social networks shape trust, acceptance, engagement, and behavioral outcomes in diverse contexts."
     },
     {
-      "name": "LLMs as research tools and methodological innovations",
-      "description": "Literature develops LLM-driven workflows for coding, data extraction, bias detection, and policy planning, while addressing validity, transparency, and reproducibility."
+      "name": "LLMs as research tools: methodological opportunities and validity challenges",
+      "description": "A large subset demonstrates LLM-enabled new workflows (labeling, simulation, ethics review) but cautions about accuracy, bias, reproducibility, and the need for validation and governance."
     },
     {
-      "name": "AI in education and learning outcomes",
-      "description": "Studies on teacher and student adoption of GenAI, tutoring, scaffolding, assessment, and curriculum mapping reveal learning gains alongside concerns about integrity, dependence, and ethics."
+      "name": "AI in education, health literacy, and public understanding",
+      "description": "Papers examine AI-enabled tutoring, AI literacy, pedagogy, patient education, misinformation, and critical thinking, highlighting benefits for personalization and risks for overreliance, ethics, and quality."
     }
   ],
   "emergingKeywords": [
     "equity-first governance",
-    "AI device embodiment",
-    "trust and transparency in AI feedback",
-    "AI literacy in education",
+    "trust and adoption dynamics",
+    "LLMs as research tools",
+    "AI-assisted education",
+    "AI in health communication",
+    "misinformation containment with AI",
     "multi-agent LLM simulations",
-    "AI-assisted assessment",
-    "ethics of AI in health communication"
+    "ethics and bias auditing"
   ],
   "yearCounts": [
     {
